@@ -1,2 +1,2 @@
 config:
-  info: "hello springcloud config, version=1.0, age=21"
+  info: "hello springcloud config, version=1.0, age=20"
